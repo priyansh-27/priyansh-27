@@ -1,82 +1,25 @@
-<h1 align="center">
-  <span style="color:#1E88E5;">PRIYANSH KUSHWAHA</span>
-</h1>
+# Priyansh Kushwaha
 
-<p align="center">
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-</p>
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/43766021-91bc-4606-9eb8-9161f1055bc9"
-       width="150"
-       alt="Priyansh Kushwaha"/>
-</p>
+**M.Tech IT student at IIPS, DAVV | Java and Spring Boot developer**
 
-<h3 align="center">
-🎓 M.Tech (IT) | IIPS, DAVV | 🚀 Java & Spring Boot Developer
-</h3>
+I build backend and full-stack applications, with a focus on Java, Spring Boot, REST APIs, and practical tools for everyday problems. I also work with Python and web technologies.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=24&pause=1000&color=1E88E5&center=true&vCenter=true&width=700&lines=M.Tech+IT+Student;Java+%26+Spring+Boot+Developer;Backend+Development+Enthusiast;Python+%26+Django+Developer;Always+Learning+and+Building" />
-</p>
+## Featured projects
 
-<hr>
+- **[CampusNest Roommate Finder](https://github.com/priyansh-27/campusnest-roommate-finder)** — Student housing platform for discovering rental listings and connecting with potential roommates. [Live demo](https://campusnest-roommate-finder.vercel.app)
+- **[URL Shortener](https://github.com/priyansh-27/url-shortener-springboot)** — Spring Boot application that creates short links and redirects visitors to the original URLs.
+- **[Digital Steganography](https://github.com/priyansh-27/Digital-Steganography)** — JavaFX desktop app for embedding and extracting messages in images, with AES encryption.
+- **[Portfolio](https://github.com/priyansh-27/priyansh-portfolio)** — Selected projects, experience, and contact information. [View portfolio](https://priyansh-portfolio-two.vercel.app/)
 
-<h2 align="center">🤝 Let's Connect</h2>
-<p align="center">
-<a href="https://www.linkedin.com/in/priyansh-kushwaha-0985252a4">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
-</a><a href="mailto:kushawahapriyansh980@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-</a><a href="https://github.com/priyansh-27">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
-</p>
+## Skills
 
-<hr>
+**Languages:** Java, Python, JavaScript, C  
+**Backend:** Spring Boot, REST APIs, Django  
+**Frontend:** React, HTML, CSS, Bootstrap  
+**Data and tools:** PostgreSQL, MySQL, Git, Docker, Postman
 
-## 👨‍💻 About Me
+## Connect
 
-- 🎓 M.Tech (Information Technology)
-- ☕ Java & Spring Boot Developer
-- 🐍 Python & Django Developer
-- 💡 Passionate about Backend Engineering
-- 📚 Strong foundation in Data Structures & Algorithms
-- 🚀 Interested in Scalable Systems and Software Development
-- 🌱 Continuously learning modern technologies
-
----
-
-## 🛠️ Technical Skills
-
-### Languages
-Java • Python • JavaScript • C
-
-### Backend
-Spring Boot • REST APIs • Django
-
-### Frontend
-HTML • CSS • Bootstrap
-
-### Database & Tools
-• MySQL • PostgreSQL • Git • GitHub • Postman • VS Code • IntelliJ IDEA • Docker • Docker Hub
-
----
-
-
-</p>
-
-  <h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=priyansh-27&theme=default" />
-</p>
-
----
-
-## 📫 Contact
-
-📧 [kushawahapriyansh980@gmail.com](mailto:kushawahapriyansh980@gmail.com)
-
-🔗 LinkedIn: https://www.linkedin.com/in/priyansh-kushwaha-0985252a4
-
-🔗 GitHub: https://github.com/priyansh-27
+- [LinkedIn](https://www.linkedin.com/in/priyansh-kushwaha-0985252a4)
+- [Portfolio](https://priyansh-portfolio-two.vercel.app/)
+- [Email](mailto:kushwahapriyansh980@gmail.com)
